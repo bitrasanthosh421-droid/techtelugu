@@ -386,6 +386,88 @@
     .discover-item:hover { background: #FAF8F5; }
     .discover-chevron { color: var(--text-muted); font-size: 14px; }
 
+    /* Heavy Editorial Pillar Section */
+    .editorial-pillar-wrap {
+      max-width: 1280px;
+      margin: 0 auto 44px;
+      padding: 0 20px;
+    }
+    .editorial-pillar-card {
+      background: #FFFFFF;
+      border: 1px solid var(--card-border);
+      border-radius: 18px;
+      padding: 36px 40px;
+      box-shadow: var(--shadow-sm);
+    }
+    .pillar-kicker {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      color: var(--accent-orange);
+      background: #FFF1E6;
+      padding: 4px 12px;
+      border-radius: 20px;
+      margin-bottom: 12px;
+    }
+    .editorial-pillar-card h2 {
+      font-size: 24px;
+      font-weight: 900;
+      color: var(--text-main);
+      line-height: 1.3;
+      margin-bottom: 14px;
+    }
+    .editorial-pillar-card h3 {
+      font-size: 17.5px;
+      font-weight: 800;
+      color: var(--text-main);
+      margin: 24px 0 10px;
+    }
+    .editorial-pillar-card p {
+      font-size: 15px;
+      line-height: 1.75;
+      color: var(--text-sub);
+      margin-bottom: 14px;
+    }
+    .pillar-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      margin: 20px 0 12px;
+    }
+    .pillar-item {
+      background: #FAF8F5;
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 20px 22px;
+    }
+    .pillar-item h3 { margin-top: 0; font-size: 16.5px; }
+    .pillar-table-wrap { overflow-x: auto; margin: 14px 0 20px; }
+    .pillar-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      border: 1px solid #E5E7EB;
+    }
+    .pillar-table th {
+      background: #F9FAFB;
+      color: var(--text-main);
+      font-weight: 800;
+      text-align: left;
+      padding: 12px 14px;
+      border-bottom: 1px solid #E5E7EB;
+    }
+    .pillar-table td {
+      padding: 12px 14px;
+      border-bottom: 1px solid #F3F4F6;
+      color: var(--text-sub);
+    }
+    @media (max-width: 820px) {
+      .pillar-grid { grid-template-columns: 1fr; }
+      .editorial-pillar-card { padding: 24px 20px; }
+    }
+
     /* Footer */
     .cribad-footer {
       background: var(--bg);
@@ -2507,6 +2589,105 @@
     </div>
   </main>
 
+  
+  <section class="editorial-pillar-wrap">
+    <div class="editorial-pillar-card">
+      <span class="pillar-kicker">TECH TELUGU EDITORIAL KNOWLEDGE BASE</span>
+      <h2>Complete 2026 Blueprint: AI Systems, Creator Editing, Developer Automation &amp; Digital Privacy</h2>
+      <p>
+        Welcome to <strong>Tech Telugu (mycoinrush.online)</strong>, an independent technical publication and digital learning hub curated by Bitra Santhosh. Rather than publishing shallow summaries or external link lists, every masterclass on this platform is engineered as a complete, self-contained reference manual. Whether you are a student building your first automated Python script, a video creator scaling short-form Reels to 4K 60fps, or an entrepreneur automating business operations with structured AI prompts, our curriculum is designed to take you from foundational theory to production-ready execution.
+      </p>
+
+      <div class="pillar-grid">
+        <div class="pillar-item">
+          <h3>1. AI Prompt Engineering &amp; Autonomous Workflows</h3>
+          <p>
+            Modern large language models (LLMs) deliver inconsistent output when given vague, single-sentence instructions. Across our AI Prompt masterclasses, we teach the <strong>RCFE Framework (Role, Context, Format, Execution)</strong>. By explicitly defining the AI persona, constraining output schemas (such as JSON, Markdown tables, or modular HTML/CSS), and providing few-shot examples, you eliminate hallucinations and turn general-purpose chatbots into deterministic productivity engines. Our 50+ business prompt templates, Perplexity citation workflows, and custom AI bot architectures demonstrate how to apply these patterns to market research, e-commerce copywriting, and automated customer support.
+          </p>
+        </div>
+
+        <div class="pillar-item">
+          <h3>2. High-Retention Video Editing &amp; Visual Design</h3>
+          <p>
+            Short-form video algorithms prioritize watch time, frame clarity, and visual pacing in the first 1.5 seconds. Our editing guides break down the exact technical settings used by top creators—including <strong>CapCut PC hardware acceleration, Optical Flow frame interpolation, 4K 60fps bitrate optimization (25–35 Mbps CBR), and keyframe motion easing</strong>. For static visuals and thumbnails, our Snapseed mobile RAW color-grading, Remove.bg clean alpha masking, and Canva AI Magic Studio workflows teach you how to maintain consistent brand typography, high-contrast focal points, and crisp mobile-first aspect ratios without expensive desktop suites.
+          </p>
+        </div>
+
+        <div class="pillar-item">
+          <h3>3. Developer Automation &amp; Zero-Code Web Building</h3>
+          <p>
+            Building interactive tools no longer requires years of boilerplate memorization, provided you understand system architecture. Our developer guides walk through <strong>Google Antigravity agentic workflows, VS Code + AI pair-programming, Python BeautifulSoup/Playwright data extraction, and single-file responsive web applications</strong>. You will learn how to structure semantic HTML5, write clean modular CSS variables, handle client-side DOM state safely, and respect rate limits, <code>robots.txt</code> policies, and ethical engineering standards when automating repetitive web tasks.
+          </p>
+        </div>
+
+        <div class="pillar-item">
+          <h3>4. Digital Privacy, Security &amp; Organic Traffic Funnels</h3>
+          <p>
+            Scaling an online presence requires protecting your digital identity while building reliable audience funnels. Our security and growth guides cover <strong>hardware/TOTP two-factor authentication, disposable email hygiene to prevent credential stuffing and newsletter spam, Notion second-brain knowledge systems, and viral Reel-to-Website conversion funnels</strong>. By pairing educational short-form hooks with deep, searchable web guides, creators can build sustainable organic traffic that compounds over time rather than relying solely on unpredictable social feeds.
+          </p>
+        </div>
+      </div>
+
+      <h3>Master Curriculum Overview: What You Will Learn Across Our 20 Guides</h3>
+      <div class="pillar-table-wrap">
+        <table class="pillar-table">
+          <thead>
+            <tr>
+              <th>Focus Area</th>
+              <th>Core Tools &amp; Technologies</th>
+              <th>Key Practical Outcomes</th>
+              <th>Skill Level</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>AI Trading &amp; Research Bots</strong></td>
+              <td>Python, yfinance, RSI/MACD, LLM Reasoning</td>
+              <td>Automated technical indicator scoring &amp; structured risk analysis</td>
+              <td>Intermediate</td>
+            </tr>
+            <tr>
+              <td><strong>Business &amp; Product Prompts</strong></td>
+              <td>ChatGPT, Claude, RCFE Framework</td>
+              <td>50+ reusable copywriting, SOP, and product launch templates</td>
+              <td>Beginner &ndash; Pro</td>
+            </tr>
+            <tr>
+              <td><strong>AI Video &amp; Reel Production</strong></td>
+              <td>Kling AI, Runway Gen-3, CapCut 4K</td>
+              <td>Cinematic AI transformations, Optical Flow 60fps &amp; zero-lag exports</td>
+              <td>All Levels</td>
+            </tr>
+            <tr>
+              <td><strong>Photo &amp; Thumbnail Design</strong></td>
+              <td>Snapseed, Canva AI, Background Masking</td>
+              <td>High-CTR thumbnails, selective RAW tuning &amp; clean edge cutouts</td>
+              <td>Beginner &ndash; Pro</td>
+            </tr>
+            <tr>
+              <td><strong>Web &amp; Python Automation</strong></td>
+              <td>VS Code, Antigravity, Python, HTML/CSS/JS</td>
+              <td>Responsive single-page apps, ethical scraping &amp; workflow automation</td>
+              <td>Beginner &ndash; Int.</td>
+            </tr>
+            <tr>
+              <td><strong>Privacy &amp; Productivity</strong></td>
+              <td>Notion, Temp-Mail Hygiene, 2FA</td>
+              <td>Zero-spam inbox protection &amp; organized project management</td>
+              <td>All Levels</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Editorial Quality &amp; Verification Standards</h3>
+      <p>
+        Every guide published on <strong>mycoinrush.online</strong> goes through a strict internal verification process before going live. We test all code snippets, verify prompt outputs across multiple model runs, avoid third-party executable hosting or copyrighted software redistribution, and keep our tutorials focused strictly on legitimate, official workflows. Use the search bar above or select any category pill to jump straight into a step-by-step masterclass.
+      </p>
+    </div>
+  </section>
+  
+
   <!-- Discover More Section -->
   <section class="discover-more-section">
     <div class="discover-more-box">
@@ -2547,7 +2728,6 @@
           <p class="footer-brand-desc">
             Find useful things &mdash; apps, AI prompts, websites, editing tips, and useful info in simple language.
           </p>
-          <a href="portfolio.html" class="footer-pill-btn">&#128187; Founder Portfolio</a>
           <div class="footer-social-row">
             <a href="https://instagram.com/santhoshofficial_09" target="_blank" rel="noopener" class="footer-soc-btn" aria-label="Instagram">&#128248;</a>
             <a href="https://youtube.com/" target="_blank" rel="noopener" class="footer-soc-btn" aria-label="YouTube">&#9654;&#65039;</a>
