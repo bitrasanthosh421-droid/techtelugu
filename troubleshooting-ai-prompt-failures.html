@@ -873,18 +873,6 @@
       </p>
     
 
-      <!-- AdSense In-Article Unit -->
-      <div class="ad-box">
-        <ins class="adsbygoogle"
-             style="display:block; text-align:center;"
-             data-ad-layout="in-article"
-             data-ad-format="fluid"
-             data-ad-client="ca-pub-5301014611783028"
-             data-ad-slot="1234567890"></ins>
-        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-        <div style="font-size:11px;color:#9CA3AF;margin-top:4px">Advertisement</div>
-      </div>
-
       
     <section id="sec-1" class="article-section">
       <h2>1. Diagnosing Context Drift in Long Conversations</h2>
@@ -907,47 +895,21 @@
   
 
       
-      <section class="article-section">
-        <h2>Implementation Checklist &amp; Prompt Calibration for AI Prompts</h2>
-        <p>
-          To get consistent, publication-grade results from the workflows in <strong>Troubleshooting Common AI Prompt Failures & Hallucinations</strong>, avoid running a prompt only once and accepting the first draft. Production prompt engineering relies on iterative calibration: lock your role definition, supply concrete constraints, and audit the output against a clear rubric before deploying it in your business or content pipeline.
-        </p>
-        <table>
-          <thead>
-            <tr>
-              <th>Calibration Parameter</th>
-              <th>Recommended Setting</th>
-              <th>Impact on Output Quality</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Context Specificity</strong></td>
-              <td>Include audience, tone, and length limits</td>
-              <td>Eliminates generic filler and keeps responses focused</td>
-            </tr>
-            <tr>
-              <td><strong>Output Formatting</strong></td>
-              <td>Request Markdown tables, JSON, or numbered steps</td>
-              <td>Makes copy-pasting into apps or scripts effortless</td>
-            </tr>
-            <tr>
-              <td><strong>Negative Constraints</strong></td>
-              <td>Explicitly ban buzzwords and fluff intros</td>
-              <td>Improves clarity, readability, and directness</td>
-            </tr>
-            <tr>
-              <td><strong>Iterative Refinement</strong></td>
-              <td>Run 1 critique pass asking for weak spots</td>
-              <td>Catches logical gaps and improves factual precision</td>
-            </tr>
-          </tbody>
-        </table>
-        <p>
-          <strong>Pro Workflow Tip:</strong> Save your best-performing variations inside a dedicated prompt library with version notes. Whenever an AI model receives an update, test your saved template against three sample inputs to confirm formatting and tone remain consistent.
-        </p>
-      </section>
-    
+    <section class="article-section">
+      <h2>Diagnosing Prompt Drift, Refusals &amp; Format Breakage</h2>
+      <p>
+        When an AI model ignores formatting instructions or outputs generic fluff, the root cause is usually conflicting constraints or buried instructions in the middle of a long prompt. Place critical output rules (such as JSON keys or tone bans) at the very end of the prompt where attention weights are strongest, split complex multi-step tasks into two sequential prompts (Draft &rarr; Format/Verify), and lower temperature to <code>0.2&ndash;0.4</code> for deterministic technical or analytical tasks.
+      </p>
+      <table>
+        <thead><tr><th>Symptom</th><th>Likely Cause</th><th>Immediate Fix</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Broken JSON/Markdown</strong></td><td>Task too complex for single pass</td><td>Separate reasoning pass from formatting pass</td></tr>
+          <tr><td><strong>Generic Buzzwords</strong></td><td>No negative constraints or examples</td><td>Add 2 real sample outputs (few-shot)</td></tr>
+          <tr><td><strong>Truncated Output</strong></td><td>Requested too many items at once</td><td>Batch into chunks of 5&ndash;10 items per call</td></tr>
+        </tbody>
+      </table>
+    </section>
+  
 
       
     <section class="article-section" id="sec-prompts">
@@ -1041,17 +1003,10 @@ If any fact cannot be verified, explicitly flag it as unverified before proceedi
         </a>
       </div>
 
-      <!-- Leave a Reply -->
+      <!-- Editorial Feedback Card -->
       <div class="reply-box">
-        <h3>Leave a Reply</h3>
-        <p class="reply-note">Your email address will not be published. Required fields are marked *</p>
-        <form onsubmit="event.preventDefault(); document.getElementById('reply-status').style.display='block'; this.reset();">
-          <textarea class="reply-textarea" rows="4" placeholder="Write your comment or question..." required></textarea>
-          <input type="text" class="reply-input" placeholder="Name *" required>
-          <input type="email" class="reply-input" placeholder="Email *" required>
-          <button type="submit" class="reply-submit">Post Comment</button>
-          <div id="reply-status" style="display:none;margin-top:10px;color:#16A34A;font-size:13.5px;font-weight:700">Thank you! Your comment has been submitted for moderation.</div>
-        </form>
+        <h3>Have a Question About This Guide?</h3>
+        <p class="reply-note">Need help adapting a prompt, script, or workflow? Reach our editorial team directly at <strong>support@mycoinrush.online</strong> or submit feedback on our <a href="contact.html" style="color:#FF6B00;font-weight:700;text-decoration:none">Contact Page &rarr;</a></p>
       </div>
     </article>
 
@@ -1428,8 +1383,7 @@ If any fact cannot be verified, explicitly flag it as unverified before proceedi
           <a href="index.html" class="footer-pill-btn">&#128241; Useful Apps Guide</a>
           <div class="footer-social-row">
             <a href="https://instagram.com/santhoshofficial_09" target="_blank" rel="noopener" class="footer-soc-btn" aria-label="Instagram">&#128248;</a>
-            <a href="https://youtube.com/" target="_blank" rel="noopener" class="footer-soc-btn" aria-label="YouTube">&#9654;&#65039;</a>
-            <a href="https://t.me/" target="_blank" rel="noopener" class="footer-soc-btn" aria-label="Telegram">&#9992;&#65039;</a>
+            <a href="contact.html" class="footer-soc-btn" aria-label="Contact">&#9993;&#65039;</a>
           </div>
         </div>
         <div class="footer-nav-cols">

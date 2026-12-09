@@ -873,18 +873,6 @@
       </p>
     
 
-      <!-- AdSense In-Article Unit -->
-      <div class="ad-box">
-        <ins class="adsbygoogle"
-             style="display:block; text-align:center;"
-             data-ad-layout="in-article"
-             data-ad-format="fluid"
-             data-ad-client="ca-pub-5301014611783028"
-             data-ad-slot="1234567890"></ins>
-        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-        <div style="font-size:11px;color:#9CA3AF;margin-top:4px">Advertisement</div>
-      </div>
-
       
     <section id="sec-1" class="article-section">
       <h2>1. Setting Up Your Zero-Cost Developer Environment</h2>
@@ -917,47 +905,21 @@
   
 
       
-      <section class="article-section">
-        <h2>Production Architecture Checklist &amp; Reliability Standards</h2>
-        <p>
-          Moving from a quick prototype to a dependable workflow in <strong>Zero-Code Web Development: ChatGPT & VS Code Setup for Beginners</strong> requires clear separation of concerns, defensive error handling, and clean documentation. Whether you are configuring an AI agent, writing a Python automation script, or deploying a web application, follow these engineering guardrails to prevent silent failures.
-        </p>
-        <table>
-          <thead>
-            <tr>
-              <th>Engineering Layer</th>
-              <th>Best Practice Standard</th>
-              <th>Common Mistake to Avoid</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Input Validation</strong></td>
-              <td>Sanitize URLs, schemas, and user inputs early</td>
-              <td>Passing unvalidated payloads straight to execution</td>
-            </tr>
-            <tr>
-              <td><strong>Rate Limits &amp; Retries</strong></td>
-              <td>Use exponential backoff and local caching</td>
-              <td>Hammering APIs in tight loops without delays</td>
-            </tr>
-            <tr>
-              <td><strong>Secrets Management</strong></td>
-              <td>Store API keys in environment variables (<code>.env</code>)</td>
-              <td>Hardcoding credentials inside public client code</td>
-            </tr>
-            <tr>
-              <td><strong>Observability</strong></td>
-              <td>Log clear status codes and actionable errors</td>
-              <td>Swallowing exceptions silently with empty catch blocks</td>
-            </tr>
-          </tbody>
-        </table>
-        <p>
-          <strong>Testing Before Deployment:</strong> Validate every script or web interface with both normal edge-case inputs and empty/malformed inputs. Confirming predictable fallback behavior ensures your automation remains stable even when external data sources change format.
-        </p>
-      </section>
-    
+    <section class="article-section">
+      <h2>Debugging AI-Generated HTML/CSS in VS Code Live Server</h2>
+      <p>
+        Even the best AI-generated web page occasionally breaks on mobile screens due to fixed pixel widths or overlapping z-index headers. Open your project in VS Code with the Live Server extension, press <code>F12</code> in Chrome or Edge to toggle the Device Toolbar, and test at <code>375px</code> (mobile) and <code>1280px</code> (desktop). Whenever you spot horizontal overflow, paste the exact offending CSS block back into ChatGPT and ask for a <code>minmax()</code> CSS Grid fix rather than regenerating the entire file from scratch.
+      </p>
+      <table>
+        <thead><tr><th>Common Layout Bug</th><th>Root Cause</th><th>One-Line CSS Fix</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Horizontal Scrollbar</strong></td><td>Fixed width element wider than 375px</td><td><code>max-width: 100%; overflow-x: hidden;</code></td></tr>
+          <tr><td><strong>Squished Cards</strong></td><td>Missing responsive grid wrap</td><td><code>grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));</code></td></tr>
+          <tr><td><strong>Hidden Sticky Nav</strong></td><td>Parent element has <code>overflow: hidden</code></td><td>Change parent to <code>overflow-x: clip;</code></td></tr>
+        </tbody>
+      </table>
+    </section>
+  
 
       
     <section class="article-section" id="sec-prompts">
@@ -1056,17 +1018,10 @@ Deliver 100% complete, working code with no placeholders or truncated code.</pre
         </a>
       </div>
 
-      <!-- Leave a Reply -->
+      <!-- Editorial Feedback Card -->
       <div class="reply-box">
-        <h3>Leave a Reply</h3>
-        <p class="reply-note">Your email address will not be published. Required fields are marked *</p>
-        <form onsubmit="event.preventDefault(); document.getElementById('reply-status').style.display='block'; this.reset();">
-          <textarea class="reply-textarea" rows="4" placeholder="Write your comment or question..." required></textarea>
-          <input type="text" class="reply-input" placeholder="Name *" required>
-          <input type="email" class="reply-input" placeholder="Email *" required>
-          <button type="submit" class="reply-submit">Post Comment</button>
-          <div id="reply-status" style="display:none;margin-top:10px;color:#16A34A;font-size:13.5px;font-weight:700">Thank you! Your comment has been submitted for moderation.</div>
-        </form>
+        <h3>Have a Question About This Guide?</h3>
+        <p class="reply-note">Need help adapting a prompt, script, or workflow? Reach our editorial team directly at <strong>support@mycoinrush.online</strong> or submit feedback on our <a href="contact.html" style="color:#FF6B00;font-weight:700;text-decoration:none">Contact Page &rarr;</a></p>
       </div>
     </article>
 
@@ -1451,8 +1406,7 @@ Deliver 100% complete, working code with no placeholders or truncated code.</pre
           <a href="index.html" class="footer-pill-btn">&#128241; Useful Apps Guide</a>
           <div class="footer-social-row">
             <a href="https://instagram.com/santhoshofficial_09" target="_blank" rel="noopener" class="footer-soc-btn" aria-label="Instagram">&#128248;</a>
-            <a href="https://youtube.com/" target="_blank" rel="noopener" class="footer-soc-btn" aria-label="YouTube">&#9654;&#65039;</a>
-            <a href="https://t.me/" target="_blank" rel="noopener" class="footer-soc-btn" aria-label="Telegram">&#9992;&#65039;</a>
+            <a href="contact.html" class="footer-soc-btn" aria-label="Contact">&#9993;&#65039;</a>
           </div>
         </div>
         <div class="footer-nav-cols">
